@@ -143,7 +143,7 @@ public:
   {
     return tester->testCondition(maxIndex, this);
   }
-  ConditionOperator m_Operator;
+  ConditionOperator m_Operator{};
   std::vector<Condition*> m_Conditions;
 };
 Q_DECLARE_METATYPE(SubCondition)
@@ -303,7 +303,7 @@ public:
 
   struct DependencyPattern
   {
-    PluginType type;
+    PluginType type{};
     SubCondition condition;
   };
 
@@ -311,7 +311,7 @@ public:
 
   struct PluginTypeInfo
   {
-    PluginType m_DefaultType;
+    PluginType m_DefaultType{};
     DependencyPatternList m_DependencyPatterns;
   };
 
@@ -337,7 +337,7 @@ private:
 
   struct LeafInfo
   {
-    int priority;
+    int priority{};
     QString path;
   };
 
@@ -466,7 +466,7 @@ private:
   int m_FileSystemItemSequence;
 
   // So I can find out game info (I hope)
-  MOBase::IOrganizer* m_MoInfo;
+  MOBase::IOrganizer* m_MoInfo{};
 
   // The web page in the fomod (if supplied)
   QString m_URL;

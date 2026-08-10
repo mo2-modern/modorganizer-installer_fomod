@@ -451,7 +451,7 @@ public:
   friend bool operator<=(Version const&, Version const&);
 
 private:
-  std::array<int, 4> m_version;
+  std::array<int, 4> m_version{};
 };
 
 Version::Version(QString const& v)

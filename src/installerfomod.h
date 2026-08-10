@@ -93,7 +93,7 @@ private:
   bool allowAnyFile() const;
   bool checkDisabledMods() const;
 
-  bool m_InstallerUsed;
+  bool m_InstallerUsed{};
   QString m_Url;
 };
 
