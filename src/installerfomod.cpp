@@ -210,7 +210,8 @@ InstallerFomod::install(GuessedValue<QString>& modName,
                         std::shared_ptr<IFileTree>& tree, QString& version, int& modID)
 {
   auto installerFiles = buildFomodTree(tree);
-  if (manager()->extractFiles(installerFiles).size() == installerFiles.size()) {
+  if (manager()->extractFiles(installerFiles).size() ==
+      static_cast<qsizetype>(installerFiles.size())) {
     try {
       std::shared_ptr<const IFileTree> fomodTree = findFomodDirectory(tree);
 
